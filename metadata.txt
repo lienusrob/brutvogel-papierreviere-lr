@@ -1,0 +1,27 @@
+[general]
+name=Brutvögel Papierreviere LR V2
+qgisMinimumVersion=3.22
+qgisMaximumVersion=4.99
+description=Automatisierte Revierabgrenzung nach Südbeck-Standard mit räumlichem Clustering und Phänologie-Kriterium.
+version=1.3
+author=Lienus Rob
+email=lienus.rob@hotmail.de
+about=Erstellt automatisiert Revierpolygone für avifaunistische Kartierungen.
+
+  Funktionen:
+  - Räumliches BFS-Clustering mit konfigurierbarer Suchdistanz (Standard: 50m)
+  - Anti-Ketten-Regel verhindert langgezogene Polygone
+  - Phänologie-Kriterium (Mindest-Tagesspanne)
+  - Südbeck-Statuszuweisung (C16 bis A1)
+  - Brutnachweise (BN) werden priorisiert
+  - Schnelle Nachbarsuche via QgsSpatialIndex (O(n log n))
+  - Fortschrittsanzeige und Abbruchmöglichkeit
+  - Kompatibel mit QGIS 3.22 bis 4.x
+
+tracker=https://github.com/lienusrob/brutvoegel_papierrevier_lr/issues
+repository=https://github.com/lienusrob/brutvoegel_papierrevier_lr
+homepage=https://github.com/lienusrob/brutvoegel_papierrevier_lr
+icon=icon.svg
+category=Vector
+tags=ornithologie,vogelkartierung,brutvoegel,revier,clustering,avifauna,südbeck
+changelog=Version 2.0: BFS-Clustering, QgsSpatialIndex, Fortschrittsanzeige, QGIS-4-Kompatibilität, optionale Verhaltensfelder, Suchdistanz-Standard 50m.

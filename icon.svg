@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Hintergrund -->
+  <rect width="64" height="64" rx="10" fill="#2c6e49"/>
+
+  <!-- Revierpolygon (gestrichelt) -->
+  <polygon points="32,8 56,22 50,50 14,50 8,22"
+           fill="rgba(255,255,255,0.12)"
+           stroke="#a8d5b5"
+           stroke-width="2"
+           stroke-dasharray="4,3"
+           stroke-linejoin="round"/>
+
+  <!-- Vogel-Silhouette -->
+  <!-- Körper -->
+  <ellipse cx="30" cy="34" rx="9" ry="6" fill="#ffffff"/>
+  <!-- Kopf -->
+  <circle cx="40" cy="28" r="5" fill="#ffffff"/>
+  <!-- Schnabel -->
+  <polygon points="45,27 50,28 45,30" fill="#f4a826"/>
+  <!-- Auge -->
+  <circle cx="41" cy="27" r="1.2" fill="#2c6e49"/>
+  <!-- Schwanz -->
+  <path d="M21,35 Q16,30 13,38 Q18,36 21,38 Z" fill="#ffffff"/>
+  <!-- Flügel oben (angehoben) -->
+  <path d="M30,29 Q36,22 44,24 Q38,26 34,30 Z" fill="#d4edda"/>
+
+  <!-- Messpunkte -->
+  <circle cx="32" cy="8"  r="2.2" fill="#f4a826"/>
+  <circle cx="56" cy="22" r="2.2" fill="#f4a826"/>
+  <circle cx="50" cy="50" r="2.2" fill="#f4a826"/>
+  <circle cx="14" cy="50" r="2.2" fill="#f4a826"/>
+  <circle cx="8"  cy="22" r="2.2" fill="#f4a826"/>
+</svg>
