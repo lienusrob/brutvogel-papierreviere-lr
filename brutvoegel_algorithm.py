@@ -24,16 +24,16 @@ class BrutvoegelAlgorithm(QgsProcessingAlgorithm):
         return BrutvoegelAlgorithm()
 
     def name(self):
-        return 'brutvoegel_lr_v2_algo'
+        return 'brutvogel_papierreviere_lr'
 
     def displayName(self):
-        return self.tr('Brutvögel Papierreviere LR V2')
+        return self.tr('Brutvögel Papierreviere LR')
 
     def group(self):
         return self.tr('Brutvogel Werkzeuge')
 
     def groupId(self):
-        return 'brutvogel_tools_lr_v2'
+        return 'brutvogel_papierreviere_lr'
 
     def icon(self):
         return QIcon(os.path.join(_PLUGIN_DIR, 'icon.svg'))

@@ -15,7 +15,7 @@ class BrutvoegelProvider(QgsProcessingProvider):
         self.addAlgorithm(BrutvoegelAlgorithm())
 
     def id(self):
-        return 'brutvoegel_lr_v2_provider'
+        return 'brutvogel_papierreviere_lr'
 
     def name(self):
         return 'Brutvögel Papierreviere LR V2'
