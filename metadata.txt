@@ -18,9 +18,9 @@ about=Erstellt automatisiert Revierpolygone für avifaunistische Kartierungen.
   - Fortschrittsanzeige und Abbruchmöglichkeit
   - Kompatibel mit QGIS 3.22 bis 4.x
 
-tracker=https://github.com/lienusrob/brutvoegel_papierrevier_lr/issues
-repository=https://github.com/lienusrob/brutvoegel_papierrevier_lr
-homepage=https://github.com/lienusrob/brutvoegel_papierrevier_lr
+tracker=https://github.com/lienusrob/brutvogel-papierreviere-lr/issues
+repository=https://github.com/lienusrob/brutvogel-papierreviere-lr
+homepage=https://github.com/lienusrob/brutvogel-papierreviere-lr
 icon=icon.svg
 category=Vector
 tags=ornithologie,vogelkartierung,brutvoegel,revier,clustering,avifauna,südbeck
